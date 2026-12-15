@@ -33,21 +33,8 @@ const ui = {
   },
   contact: {
     intro: {
-      pt: 'Quer conversar sobre um projeto? Me mande uma mensagem pelos canais abaixo ou use o formulário.',
-      en: 'Want to talk about a project? Reach me through the channels below or use the form.',
-    },
-    name: { pt: 'nome', en: 'name' },
-    email: { pt: 'e-mail', en: 'email' },
-    message: { pt: 'mensagem', en: 'message' },
-    send: { pt: 'enviar mensagem', en: 'send message' },
-    sending: { pt: 'enviando...', en: 'sending...' },
-    success: {
-      pt: 'Mensagem recebida! Retornarei em breve.',
-      en: 'Message received! I will get back to you soon.',
-    },
-    error: {
-      pt: 'Algo deu errado. Tente novamente ou use outro canal.',
-      en: 'Something went wrong. Try again or use another channel.',
+      pt: 'Quer conversar sobre um projeto? Me mande uma mensagem pelos canais abaixo.',
+      en: 'Want to talk about a project? Reach me through the channels below.',
     },
   },
   footer: {
