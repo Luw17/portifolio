@@ -33,8 +33,54 @@ const ui = {
   },
   contact: {
     intro: {
-      pt: 'Quer conversar sobre um projeto? Me mande uma mensagem pelos canais abaixo.',
-      en: 'Want to talk about a project? Reach me through the channels below.',
+      pt: 'Quer conversar sobre um projeto? Envie uma mensagem pelo formulário ou fale comigo pelos canais diretos.',
+      en: 'Want to talk about a project? Send a message using the form or reach me through the direct channels.',
+    },
+    channelsTitle: {
+      pt: 'canais diretos',
+      en: 'direct channels',
+    },
+    form: {
+      nameLabel: { pt: 'nome', en: 'name' },
+      namePlaceholder: { pt: 'Seu nome', en: 'Your name' },
+      emailLabel: { pt: 'e-mail', en: 'email' },
+      emailPlaceholder: { pt: 'voce@exemplo.com', en: 'you@example.com' },
+      subjectLabel: { pt: 'assunto', en: 'subject' },
+      subjectOptional: { pt: 'opcional', en: 'optional' },
+      subjectPlaceholder: {
+        pt: 'Projeto, integração, freela...',
+        en: 'Project, integration, freelance...',
+      },
+      messageLabel: { pt: 'mensagem', en: 'message' },
+      messagePlaceholder: {
+        pt: 'Conte um pouco sobre o que você precisa...',
+        en: 'Tell me a bit about what you need...',
+      },
+      submit: { pt: 'enviar mensagem', en: 'send message' },
+      submitting: { pt: 'enviando...', en: 'sending...' },
+      sendAnother: { pt: 'enviar outra mensagem', en: 'send another message' },
+      successTitle: { pt: 'Mensagem enviada!', en: 'Message sent!' },
+      successBody: {
+        pt: 'Recebi seu contato e retorno em breve.',
+        en: 'I received your message and will get back to you soon.',
+      },
+      errors: {
+        nameRequired: { pt: 'Informe seu nome.', en: 'Please enter your name.' },
+        emailInvalid: { pt: 'Informe um e-mail válido.', en: 'Please enter a valid email.' },
+        messageRequired: { pt: 'Escreva uma mensagem.', en: 'Please write a message.' },
+        rateLimit: {
+          pt: 'Muitas tentativas em sequência. Aguarde um minuto e tente novamente.',
+          en: 'Too many requests in a row. Please wait a minute and try again.',
+        },
+        forbidden: {
+          pt: 'Envio bloqueado para esta origem.',
+          en: 'Submission blocked for this origin.',
+        },
+        generic: {
+          pt: 'Não foi possível enviar sua mensagem. Tente novamente ou use um dos canais diretos.',
+          en: 'Could not send your message. Please try again or use one of the direct channels.',
+        },
+      },
     },
   },
   footer: {

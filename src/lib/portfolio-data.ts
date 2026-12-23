@@ -38,6 +38,9 @@ export const profile = {
     import.meta.env.VITE_CONTACT_WHATSAPP,
     import.meta.env.VITE_CONTACT_WHATSAPP_MESSAGE,
   ),
+  leadsEndpoint:
+    import.meta.env.VITE_LEADS_ENDPOINT?.trim() ||
+    'https://leads.luw17.online/f/portifolio-contato',
 }
 
 export const about: Bilingual = {
